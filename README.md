@@ -13,6 +13,8 @@ Dependabot.
 
 ## Scripts
 
+Use Node.js 26 with npm.
+
 ```bash
 npm install
 npm run dev           # http://localhost:4321
